@@ -15,9 +15,9 @@ The recommended way to import Catalyst Elements is to use their module files. Yo
 
 ```js
 // custom-elements.js
-import './node_modules/@catalyst-elements/catalyst-flip-button/dist/catalyst-flip-button.js';
-import './node_modules/@catalyst-elements/catalyst-toggle-button/dist/catalyst-toggle-button.js';
-import './node_modules/@catalyst-elements/catalyst-toggle-switch/dist/catalyst-toggle-switch.js';
+import './node_modules/@catalyst-elements/catalyst-flip-button/catalyst-flip-button.js';
+import './node_modules/@catalyst-elements/catalyst-toggle-button/catalyst-toggle-button.js';
+import './node_modules/@catalyst-elements/catalyst-toggle-switch/catalyst-toggle-switch.js';
 ```
 
 ```js
