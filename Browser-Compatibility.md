@@ -29,7 +29,7 @@ Then include them on each page (before importing any custom elements):
 
 ## ES5 Support
 
-When using web components written in es5, you must load the `custom-elements-es5-adapter` file beforehand on all browser that support es6 js. This is because the web components spec specifies that custom elements must be an es6 class. `custom-elements-es5-adapter` allows es5 custom elements to work in es6 environments that are expecting custom elements to follow this spec.
+When using web components written in es5, you must load the `custom-elements-es5-adapter` file beforehand on all browser that support es6+. This is because the web components spec specifies that custom elements must be an es6 class. `custom-elements-es5-adapter` allows es5 custom elements to work in es6 environments that are expecting custom elements to follow this spec.
 
 To use the `custom-elements-es5-adapter` simply load its script before loading any es5 elements.
 
