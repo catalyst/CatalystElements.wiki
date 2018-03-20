@@ -29,7 +29,7 @@ Then include them on each page (before importing any custom elements):
 
 ## ES5 Support
 
-When using web components written in es5, you must load the `custom-elements-es5-adapter` file beforehand on all browser that support es6+. This is because the web components spec specifies that custom elements must be an es6 class. `custom-elements-es5-adapter` allows es5 custom elements to work in es6 environments that are expecting custom elements to follow this spec.
+When using web components written in es5, you must load the `custom-elements-es5-adapter` file beforehand on all browser that support es6+. This is because the web components spec specifies that custom elements must be an es6+ class. `custom-elements-es5-adapter` allows es5 custom elements to work in es6+ environments that are expecting custom elements to follow this spec.
 
 To use the `custom-elements-es5-adapter` simply load its script before loading any es5 elements.
 
@@ -37,9 +37,9 @@ To use the `custom-elements-es5-adapter` simply load its script before loading a
 <script src="node_modules/@webcomponents/webcomponentsjs/custom-elements-es5-adapter.js"></script>
 ```
 
-Note: In browser that don't have support for es6, a syntax error will be displayed on the console - This is not an issue, it is expected behavior.
+Note: In browser that don't have support for es6+, a syntax error will be displayed on the console - This is not an issue, it is expected behavior.
 
-Currently es5 and es6 elements cannot be used together. See this [issue](https://github.com/webcomponents/custom-elements/issues/142) for more details.
+Currently es5 and es6+ elements cannot be used together. See this [issue](https://github.com/webcomponents/custom-elements/issues/142) for more details.
 
 ## Modules
 
